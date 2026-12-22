@@ -38,6 +38,13 @@
 
 - **希薄溶液の性質の概念**
 
+#### 反応速度・化学平衡
+
+- **反応速度の概念**
+- **化学平衡の概念**
+- **電離平衡の概念**
+- **溶解度積の概念**
+
 ## 利用方法
 
 ポータルページから利用したい学習アプリを選択してください。
@@ -65,6 +72,10 @@ chem_app_concept_ideal-vs-real-gas
 chem_app_concept_vapor-liquid-equilibrium
 chem_app_concept_vapor-liquid-equilibrium-basic
 chem_app_concept_colligative-properties
+chem_app_concept_reaction-rate
+chem_app_concept_chemical-equilibrium
+chem_app_concept_ionization-equilibrium
+chem_app_concept_solubility-product
 chem_app_concept_battery
 chem_app_concept_electrolysis
 chem_app_calc_mol
@@ -83,9 +94,16 @@ chem_app_calc_gas-laws
 
 ## バージョン
 
-現在のバージョン：**v1.6.0**
+現在のバージョン：**v1.7.0**
 
 ## 更新情報（リリースノート）
+
+### v1.7.0 — 2026-12-23
+
+- **反応速度の概念**・**化学平衡の概念**・**電離平衡の概念**・**溶解度積の概念**の4つの学習アプリをポータルに追加
+- 「化学」→「反応速度・化学平衡」の分野を新設（「溶液」の次）
+- 新規アプリのGitHub Pagesへのリンクを実装
+- 掲載アプリ一覧および関連リポジトリ一覧を更新
 
 ### v1.6.0 — 2026-10-27
 
@@ -159,6 +177,10 @@ chem_app_calc_gas-laws
 - [chem_app_concept_vapor-liquid-equilibrium](https://github.com/k2ka3711/chem_app_concept_vapor-liquid-equilibrium)
 - [chem_app_concept_vapor-liquid-equilibrium-basic](https://github.com/k2ka3711/chem_app_concept_vapor-liquid-equilibrium-basic)
 - [chem_app_concept_colligative-properties](https://github.com/k2ka3711/chem_app_concept_colligative-properties)
+- [chem_app_concept_reaction-rate](https://github.com/k2ka3711/chem_app_concept_reaction-rate)
+- [chem_app_concept_chemical-equilibrium](https://github.com/k2ka3711/chem_app_concept_chemical-equilibrium)
+- [chem_app_concept_ionization-equilibrium](https://github.com/k2ka3711/chem_app_concept_ionization-equilibrium)
+- [chem_app_concept_solubility-product](https://github.com/k2ka3711/chem_app_concept_solubility-product)
 - [chem_app_concept_battery](https://github.com/k2ka3711/chem_app_concept_battery)
 - [chem_app_concept_electrolysis](https://github.com/k2ka3711/chem_app_concept_electrolysis)
 - [chem_app_calc_mol](https://github.com/k2ka3711/chem_app_calc_mol)
